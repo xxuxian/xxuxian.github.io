@@ -143,6 +143,7 @@
       label: DOI
 
 - name: "Illuminating the Scene: How Virtual Environments and Learning Modes Shape Film Lighting Mastery in Virtual Reality"
+  doi: "10.1109/TVCG.2025.3549189"
   venue: "IEEE Transactions on Visualization and Computer Graphics (TVCG), IEEE VR 2025"
   award: Best Paper Honorable Mention
   thumb: 'lighting.jpg'
@@ -161,6 +162,7 @@
       label: DOI
 
 - name: "PaperBridge: Crafting Research Narratives through Human-AI Co-Exploration"
+  doi: "10.1145/3746059.3747713"
   venue: "ACM Symposium on User Interface Software and Technology (UIST)"
   thumb: 'paperbridge.jpg'
   date: "2025"
@@ -178,6 +180,7 @@
       label: Video
 
 - name: "CineVision: An Interactive Pre-visualization Storyboard System for Director–Cinematographer Collaboration"
+  doi: "10.1145/3746059.3747793"
   venue: "ACM Symposium on User Interface Software and Technology (UIST)"
   thumb: 'cinevision.jpg'
   date: "2025"
@@ -395,6 +398,7 @@
       label: PDF
 
 - name: "A Design Space for Applying the Freytag's Pyramid Structure to Data Stories"
+  doi: "10.1109/TVCG.2021.3114804"
   venue: "IEEE Transactions on Visualization and Computer Graphics (TVCG), IEEE VIS"
   thumb: 'freytag.jpg'
   date: "2021"

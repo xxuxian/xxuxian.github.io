@@ -7,44 +7,25 @@ nav_item: Awards
 
 ---
 
-
-
-
-
-<div class="mt3">
-    <h3 class="border-bottom border-light-gray ">Awards</h3>
+<section class="rows">
+  <h2>Awards</h2>
+  <ol>
     {% for award in site.data.awards %}{% unless award.hide %}
-    <div class="clearfix xs-px1 md-px4">
-    
-        <div class="col xs-col-2 px1 right-align">
-            {{award.date}}
-        </div>
-        <div class="col xs-col-10 px1">
-            <span class="bold">{{award.title}} </span> <br/> 
-            {{award.institute}}
-        </div>
-    </div>
+    <li><time>{{ award.date }}</time><div><b>{{ award.title }}</b><span>{{ award.institute }}</span></div></li>
     {% endunless %}{% endfor %}
-</div>
+  </ol>
+</section>
 
-<div class="mt4 mb4">
-    <h3 class="border-bottom border-light-gray">Professional Service</h3>
-    
+<section class="rows">
+  <h2>Professional Service</h2>
+  <div>
     {% for service in site.data.services %}
-        <div class="xs-px1 md-px4 bold mt3 mb1">{{service.cate}}</div>
-        {% for conference in service.conferences %}
-        <div class="clearfix xs-px1 md-px4">
-            <div class="col xs-col-2 px1 right-align">
-                {{ conference.date | default: "&nbsp;" }}
-            </div>
-            <div class="col xs-col-10  px1">
-                {% if conference.position %}
-                <span class="bold">{{conference.position}} </span> <br/> {{conference.conference}}
-                {% else %}
-                {{conference.conference}}
-                {% endif %}
-            </div>
-        </div>
-        {% endfor %}
+    <h3>{{ service.cate }}</h3>
+    <ol>
+      {% for c in service.conferences %}
+      <li><time>{{ c.date }}</time><div>{% if c.position %}<b>{{ c.position }}</b>{% endif %}<span>{{ c.conference }}</span></div></li>
+      {% endfor %}
+    </ol>
     {% endfor %}
-</div>
+  </div>
+</section>

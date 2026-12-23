@@ -43,9 +43,13 @@ layout: wide
   </footer>
 
   {% for x in shown %}{% if x.slug == w.slug %}{% assign n = forloop.index %}{% assign p = forloop.index0 | minus: 1 %}
-  <nav class="work-next">
-    <span>{% if p >= 0 %}<a href="/creations/{{ shown[p].slug }}/">Previous: {{ shown[p].title }}</a>{% endif %}</span>
-    <span>{% if shown[n] %}<a href="/creations/{{ shown[n].slug }}/">Next: {{ shown[n].title }}</a>{% endif %}</span>
+  <nav class="work-next" aria-label="More works">
+    {% if shown[n] %}{% assign x2 = shown[n] %}{% else %}{% assign x2 = shown[0] %}{% endif %}
+    <a class="work-next-card" href="/creations/{{ x2.slug }}/">
+      <span class="work-next-text"><small>Next work</small><strong>{{ x2.title }}</strong><small>{{ x2.year }}. {{ x2.medium }}</small></span>
+      <img src="/assets/img/works/{{ x2.cover }}" alt="" loading="lazy">
+    </a>
+    {% if p >= 0 %}<a class="work-prev" href="/creations/{{ shown[p].slug }}/">Previous: {{ shown[p].title }}</a>{% endif %}
   </nav>
   {% endif %}{% endfor %}
 </article>

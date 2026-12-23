@@ -4,6 +4,7 @@ title: "Selected Publications"
 header_title: Selected Publications
 include_header: page_header.html
 nav_item: Publications
+ridge: arc
 ---
 {% assign groups = "2026,2025,older" | split: "," %}
 {% for g in groups %}
@@ -23,7 +24,7 @@ nav_item: Publications
         <p class="pub-authors">{{ p.authors }}</p>
         <p class="pub-venue">{{ p.venue }}{% if g == "older" %}, {{ p.date }}{% endif %}</p>
         {% if p.award %}<p class="pub-award">{{ p.award }}</p>{% endif %}
-        {% if p.attach %}<p class="pub-links">{% for a in p.attach %}<a href="{{ a.url }}" target="_blank" rel="noopener">{{ a.label }}</a>{% endfor %}</p>{% endif %}
+        <p class="pub-links">{% for a in p.attach %}<a href="{{ a.url }}" target="_blank" rel="noopener">{{ a.label }}</a>{% endfor %}<button type="button" class="copy" data-cite data-year="{{ p.date }}"{% if p.doi %} data-doi="{{ p.doi }}"{% endif %}>Copy BibTeX</button></p>
       </div>
     </article>
     {% endif %}{% endunless %}{% endfor %}

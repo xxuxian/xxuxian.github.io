@@ -23,5 +23,5 @@
 (function() {
   "use strict";
 
-  responsiveNav('.nav-collapse');
+  if (document.querySelector('.nav-collapse')) responsiveNav('.nav-collapse');
 })();

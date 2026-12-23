@@ -4,19 +4,17 @@ title: "Talks"
 header_title: Talks
 include_header: page_header.html
 nav_item: Talks
+ridge: weave
 ---
 
-<div class="mt3 mb3 px2">
-  <h3 class="border-bottom border-light-gray">Selected Invited Talks</h3>
-  {% for t in site.data.invited_talks %}
-  <div class="clearfix xs-px1 md-px2 mb1">
-    <div class="col xs-col-3 sm-col-2 px1 right-align h5">{{ t.date }}</div>
-    <div class="col xs-col-9 sm-col-10 px1">
-      <span class="bold">{{ t.title }}</span><br/>{{ t.venue }}
-    </div>
-  </div>
-  {% endfor %}
-</div>
+<section class="rows">
+  <h2>Selected Invited Talks</h2>
+  <ol>
+    {% for t in site.data.invited_talks %}
+    <li><time>{{ t.date }}</time><div><b>{{ t.title }}</b><span>{{ t.venue }}</span></div></li>
+    {% endfor %}
+  </ol>
+</section>
 
 {% comment %} Hidden for now: photo section. Remove the comment tags to show it again.
 <div class="px2"><h3 class="border-bottom border-light-gray">Outreach and Moments</h3></div>
@@ -38,4 +36,4 @@ nav_item: Talks
 {% endunless %}{% endfor %}
 </div>
 {% endcomment %}
-<div class="mb4"></div>
+

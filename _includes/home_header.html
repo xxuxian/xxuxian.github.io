@@ -1,16 +1,19 @@
-<div class="home-head home-head--a">
-  <div class="home-head__id">
-    <img data-src="{% include image-url.html path=site.thumbnail_path %}" alt="Portrait of {{ site.name }}" class="lazyload home-head__photo border border-light-gray bg-white">
-    <h2 class="home-head__name">{{ site.name }}</h2>
-    {% include home-links.html %}
+<header class="home-top">
+  <div class="home-head home-head--a">
+    <div class="home-head__id">
+      <img src="{% include image-url.html path=site.thumbnail_path %}" width="170" height="170" alt="Portrait of {{ site.name }}" class="home-head__photo">
+      <h1 class="home-head__name">{{ site.name }}</h1>
+      {% include home-links.html %}
+    </div>
+    <div class="home-head__research">
+      <ul class="home-head__themes">
+        <li><button type="button" data-shape="mountain" aria-pressed="true">Arts and Technology</button></li>
+        <li><button type="button" data-shape="weave" aria-pressed="false">Human–AI Co-Creation and AI Filmmaking</button></li>
+        <li><button type="button" data-shape="arc" aria-pressed="false">Cinematic Data Storytelling</button></li>
+        <li><button type="button" data-shape="dome" aria-pressed="false">Immersive Arts Education</button></li>
+        <li><button type="button" data-shape="sleeve" aria-pressed="false">Digital Heritage of Chinese Opera</button></li>
+      </ul>
+    </div>
   </div>
-  <div class="home-head__research">
-    <ul class="home-head__themes">
-      <li>Arts and Technology</li>
-      <li>Human–AI Co-Creation and AI Filmmaking</li>
-      <li>Cinematic Data Storytelling</li>
-      <li>Immersive Arts Education</li>
-      <li>Digital Heritage of Chinese Opera</li>
-    </ul>
-  </div>
-</div>
+  <canvas class="ridge ridge--home" data-shape="mountain" data-sun aria-hidden="true"></canvas>
+</header>

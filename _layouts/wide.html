@@ -13,7 +13,7 @@
   {% elsif layout.include_header %}
     {% include header.html include_header=layout.include_header %}
   {% endif %}
-  <main>
+  <main id="content">
     {{ content }}
   </main>
   {% if layout.bottom_include %}

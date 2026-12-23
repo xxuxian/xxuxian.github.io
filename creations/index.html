@@ -44,11 +44,17 @@ nav_item: Creations
   buttons.forEach(function (b) {
     b.addEventListener('click', function () {
       var t = b.getAttribute('data-type');
-      buttons.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
-      cards.forEach(function (c) {
-        // the cover work joins the wall only when a filter is on
-        c.hidden = t ? c.getAttribute('data-type') !== t : c.hasAttribute('data-hero');
-      });
+      function apply() {
+        buttons.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        cards.forEach(function (c) {
+          // the cover work joins the wall only when a filter is on
+          c.hidden = t ? c.getAttribute('data-type') !== t : c.hasAttribute('data-hero');
+        });
+      }
+      // works glide to their new places where the browser can do it
+      if (!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) return apply();
+      cards.forEach(function (c, i) { c.style.viewTransitionName = 'card-' + i; });
+      document.startViewTransition(apply).finished.then(function () { cards.forEach(function (c) { c.style.viewTransitionName = ''; }); });
     });
   });
 })();

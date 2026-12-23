@@ -1,7 +1,7 @@
 <div class="clearfix mxn2">
   <div class="col md-col-8 sm-col-12 px2">
-    <div class="bg-light-yellow pre h5 px2 py1 border-left mb3">I am looking for motivated PhD students (including Hong Kong PhD Fellowship Scheme applicants), RAs, and interns. <br />
-      If you are interested, please email me at xianxu@ln.edu.hk</div>
+    <div class="call">I am looking for motivated PhD students (including Hong Kong PhD Fellowship Scheme applicants), RAs, and interns. <br />
+      If you are interested, please email me at <button type="button" class="copy" data-copy="xianxu@ln.edu.hk">xianxu@ln.edu.hk</button></div>
     <h3 class="mt0 mb1">About me</h3>
 
     <p>
@@ -46,14 +46,14 @@
       Peking University Press, 2026) brings her filmmaking and research together.
     </p>
   </div>
-  <div class="col md-col-4 sm-col-12 px2 ">
+  <div class="col md-col-4 sm-col-12 px2 home-news">
     <h3 class="mt0 mb0">News</h3>
-    <div class="clearfix max-height-800 overflow-scroll">
-      <ul class="dark-gray" style="padding-left: 25px;">
+    <div class="clearfix">
+      <ol>
         {% for new in site.data.news %}
-        <li class="home-news__item">[<b>{{new.date}}</b>] {{ new.title }}</li>
+        <li><time>{{ new.date }}</time><span>{{ new.title }}</span></li>
         {% endfor %}
-      </ul>
+      </ol>
     </div>
   </div>
 </div>
