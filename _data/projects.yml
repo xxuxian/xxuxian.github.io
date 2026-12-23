@@ -102,6 +102,7 @@
       label: DOI
 
 - name: "When Effort Becomes Visible: Facet-Level Shifts in Evaluation and Workload during VR Teamwork"
+  hide: true
   venue: "IEEE Transactions on Visualization and Computer Graphics (TVCG), IEEE VR 2026"
   thumb: 'tracevr.jpg'
   date: "2026"
@@ -128,6 +129,7 @@
       label: DOI
 
 - name: "Unpacking Discourses on Childbirth and Parenthood in Popular Social Media Platforms Across China, Japan, and South Korea"
+  hide: true
   venue: "International AAAI Conference on Web and Social Media (ICWSM)"
   thumb: 'icwsm.jpg'
   date: "2026"
@@ -328,6 +330,7 @@
   
 
 - name: "Digital Democracy at Crossroads: A Meta-Analysis of Web and AI Influence on Global Elections"
+  hide: true
   venue: "The ACM Web Conference (WWW)"
   thumb: 'democracy.jpg'
   date: "2024"
