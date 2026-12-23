@@ -63,17 +63,13 @@ contact_urls:
   
 
 # Jekyll build settings
-paginate: 10
-paginate_path: "/writing/page:num"
-permalink: "/writing/:year/:month/:day/:title/"
 sass:
   sass_dir: "/assets/css"
   style: :compressed
 highlighter: rouge
-timezone: 'America/Los_Angeles'
+timezone: 'Asia/Hong_Kong'
 
 # Plugins (GitHub Pages only support a few)
 gems:
   - jekyll-redirect-from
   - jekyll-sitemap
-  - jekyll-paginate
