@@ -1,18 +1,32 @@
 ---
 layout: default
-title: "Research"
+title: "Publications"
 header_title: Publications
 include_header: page_header.html
 nav_item: Publications
-extra_scripts:
-- /assets/js/papers.js
 ---
-
-
-
-<!-- {% capture url_path %}{{site.url}}{{page.url}}{% endcapture %}
-<a> {{url_path}} </a> -->
-
-{% for project in site.data.projects %}{% unless project.hide %}
-{% include project-outline.html project=project %}
-{% endunless %}{% endfor %}
+{% assign groups = "2026,2025,older" | split: "," %}
+{% for g in groups %}
+<section class="pubs">
+  <h2 class="pubs-year">{% if g == "older" %}2024 and earlier{% else %}{{ g }}{% endif %}</h2>
+  <div class="pubs-list">
+    {% for p in site.data.projects %}{% unless p.hide %}
+    {% assign key = p.date %}{% if p.date < "2025" %}{% assign key = "older" %}{% endif %}
+    {% if key == g %}
+    {% assign link = p.details %}{% unless link %}{% assign link = p.attach[0].url %}{% endunless %}
+    <article class="pub">
+      <div class="pub-thumb">
+        <img src="/assets/img/projects/thumbs/{{ p.thumb }}" width="720" height="450" alt="" loading="lazy">
+      </div>
+      <div class="pub-body">
+        <h3>{% if link %}<a href="{{ link }}" target="_blank" rel="noopener">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h3>
+        <p class="pub-authors">{{ p.authors }}</p>
+        <p class="pub-venue">{{ p.venue }}{% if g == "older" %}, {{ p.date }}{% endif %}</p>
+        {% if p.award %}<p class="pub-award">{{ p.award }}</p>{% endif %}
+        {% if p.attach %}<p class="pub-links">{% for a in p.attach %}<a href="{{ a.url }}" target="_blank" rel="noopener">{{ a.label }}</a>{% endfor %}</p>{% endif %}
+      </div>
+    </article>
+    {% endif %}{% endunless %}{% endfor %}
+  </div>
+</section>
+{% endfor %}
