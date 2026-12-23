@@ -249,11 +249,6 @@ a.paper-attach{
 }
 
 /* Home page typography: Merriweather for reading text, Open Sans for navigation and section headings */
-.home-interests {
-  color: #6f6f6f;
-  font-size: 1.05rem;
-  line-height: 1.55;
-}
 .home-news__item {
   @include body-font;
   font-size: 0.82rem;
@@ -261,3 +256,30 @@ a.paper-attach{
   margin-bottom: 0.55rem;
 }
 .home-news__item b { font-weight: 700; }
+
+/* Home page header */
+.home-head {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  margin: 0 auto;
+  max-width: 1040px;
+}
+.home-head__photo { border-radius: 50%; display: block; height: 170px; padding: 8px; width: 170px; }
+.home-head__name { font-size: 2rem; line-height: 1.2; margin: 0; }
+.home-head__themes { list-style: none; margin: 0; padding: 0; }
+.home-head__links { margin-left: -0.3rem; margin-top: 0.8rem; }
+
+.home-head--a { gap: 72px; }
+.home-head--a .home-head__id { text-align: center; }
+.home-head--a .home-head__photo { margin: 0 auto 0.9rem; }
+.home-head--a .home-head__links { margin-left: 0; margin-top: 0.5rem; }
+.home-head--a .home-head__research { border-left: 1px solid #d5dde3; padding: 12px 0 12px 72px; }
+.home-head--a .home-head__themes li { font-size: 1.1rem; line-height: 1.6; margin: 0 0 0.55rem; }
+.home-head--a .home-head__themes li:last-child { margin-bottom: 0; }
+
+@media screen and (max-width: 700px) {
+  .home-head { flex-direction: column; gap: 20px; text-align: center; }
+  .home-head--a .home-head__research { border-left: 0; padding: 0; }
+  .home-head__links { margin-left: 0; }
+}
