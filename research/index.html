@@ -13,6 +13,6 @@ extra_scripts:
 <!-- {% capture url_path %}{{site.url}}{{page.url}}{% endcapture %}
 <a> {{url_path}} </a> -->
 
-{% for project in site.data.projects %}
+{% for project in site.data.projects %}{% unless project.hide %}
 {% include project-outline.html project=project %}
-{% endfor %}
+{% endunless %}{% endfor %}

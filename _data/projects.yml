@@ -1,16 +1,21 @@
 - name: "Human-Machine Symbiosis: A Practical Guide to Filmmaking in the AI Era (《人机共生：AI时代电影制作实操指南》)"
   date: "2026"
-  details: 
+  details: https://item.jd.com/14773557.html
   publish: Book, Peking University Press
   authors: <span class='black bold'>Xian Xu</span>, Ting Xu
   featured: true
   image: 'book-human-machine-symbiosis.jpg'
+  attach:
+    - url: "https://item.jd.com/14773557.html"
+      icon: shopping-cart
+      label: Buy
 
 - name: "DVD: Scaffolding Non-Experts’ Ideation of Data Videos Through Co-Creation With AI"
   date: "2026"
   details: https://doi.org/10.1109/TVCG.2026.3717858
   publish: IEEE Transactions on Visualization and Computer Graphics (TVCG'26)
   authors: Xiaozhu Hu, Yuchao Zhuo, Bingyuan Wang, Zeyu Wang, Mingming Fan, Tristan Braud, <span class='black bold'>Xian Xu</span>*  (*corresponding author)
+  image: 'dvd26.jpg'
   attach:
     - url: "https://doi.org/10.1109/TVCG.2026.3717858"
       icon: file
@@ -21,6 +26,7 @@
   details: https://doi.org/10.1109/TLT.2026.3739765
   publish: IEEE Transactions on Learning Technologies (TLT'26)
   authors: Tianyi Zhang, <span class='black bold'>Xian Xu</span>, Xiya Feng, Shiqin Hou, Hui Li, Anyi Rao
+  image: 'tlt26.jpg'
   attach:
     - url: "https://doi.org/10.1109/TLT.2026.3739765"
       icon: file
@@ -35,12 +41,14 @@
     - url: "https://doi.org/10.1080/10447318.2026.2745545"
       icon: file
       label: DOI
+  hide: true
 
 - name: "Data Visualization for Teenage Teaching: A Review of Current Applications, Pedagogical Strategies, and Impact on Learning"
   date: "2026"
   details: https://doi.org/10.1109/TVCG.2026.3700620
   publish: IEEE Transactions on Visualization and Computer Graphics (TVCG'26)
   authors: Xingyu Lan, <span class='black bold'>Xian Xu</span>, Yifan Wang
+  image: 'teenage26.jpg'
   attach:
     - url: "https://doi.org/10.1109/TVCG.2026.3700620"
       icon: file
@@ -51,6 +59,7 @@
   details: https://doi.org/10.1109/TVCG.2026.3695959
   publish: IEEE Transactions on Visualization and Computer Graphics (TVCG'26)
   authors: Zixin Chen, Yuhang Zeng, Sicheng Song, Yanna Lin, <span class='black bold'>Xian Xu</span>, Huamin Qu, Meng Xia
+  image: 'vizqstudio26.jpg'
   attach:
     - url: "https://doi.org/10.1109/TVCG.2026.3695959"
       icon: file
@@ -61,6 +70,7 @@
   details: https://doi.org/10.1109/TVCG.2026.3679109
   publish: IEEE Transactions on Visualization and Computer Graphics (IEEE VR'26)
   authors: Zheng Wei, Jingchen Gao, Zhe Yan, Yihan Liu, Linjie Qiu, <span class='black bold'>Xian Xu</span>, Yun Huang, Huamin Qu
+  image: 'safevr26.jpg'
   attach:
     - url: "https://doi.org/10.1109/TVCG.2026.3679109"
       icon: file
@@ -71,6 +81,7 @@
   details: https://doi.org/10.1109/TVCG.2026.3679057
   publish: IEEE Transactions on Visualization and Computer Graphics (IEEE VR'26)
   authors: Zheng Wei, Hyeonmin Lee, Yawei Zhao, Junxiang Liao, Hao Li, <span class='black bold'>Xian Xu</span>, Hayoung Oh, Lik-Hang Lee, Wai Tong, Pan Hui
+  image: 'tracevr26.jpg'
   attach:
     - url: "https://doi.org/10.1109/TVCG.2026.3679057"
       icon: file
@@ -85,26 +96,6 @@
   featured: true
   attach:
     - url: "https://doi.org/10.1016/j.visinf.2025.100284"
-      icon: file
-      label: DOI
-
-- name: "Igniting Heritage: A Framework for AI-Enhanced XR Documentary Design of Chinese Fire-Based ICH Performances"
-  date: "2026"
-  details: https://doi.org/10.1007/978-3-032-30073-7_25
-  publish: Culture and Computing, HCI International (HCII'26), LNCS
-  authors: Ting Xu, <span class='black bold'>Xian Xu</span>, David Yip
-  attach:
-    - url: "https://doi.org/10.1007/978-3-032-30073-7_25"
-      icon: file
-      label: DOI
-
-- name: "AI for Creative Visual Content Generation, Editing and Understanding"
-  date: "2026"
-  details: https://doi.org/10.1145/3829249.3837800
-  publish: SIGGRAPH Asia 2026 Courses
-  authors: Tianyi Zhang, Zheng Wei, Yuqing Liu, <span class='black bold'>Xian Xu</span>, Ina Conradi Chavez, Anyi Rao
-  attach:
-    - url: "https://doi.org/10.1145/3829249.3837800"
       icon: file
       label: DOI
 

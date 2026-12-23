@@ -8,11 +8,12 @@ nav:
     # home: "/"
     Publications: "/research"
     Creations: "/creations"
-    Talks and Outreach: '/talks'
+    Talks: '/talks'
     Awards: '/awards'
-    CV: '/CV'
-    Life: "/photos"
-  # CV: "/CV"
+    # Hidden for now. To bring a page back: uncomment it here, remove "published: false"
+    # in CV/index.html or photos/index.html, and remove its files from "exclude" below.
+    # CV: '/CV'
+    # Life: "/photos"
     
     
 
@@ -73,3 +74,36 @@ timezone: 'Asia/Hong_Kong'
 gems:
   - jekyll-redirect-from
   - jekyll-sitemap
+
+# Kept in the repository but not published on the site
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - XIAN_CV.pdf
+  - assets/pdf/XIAN_CV.pdf
+  - assets/img/photos/arms.jpg
+  - assets/img/photos/cam.jpg
+  - assets/img/photos/cam2.jpg
+  - assets/img/photos/graduate.jpg
+  - assets/img/photos/la.jpg
+  - assets/img/photos/nice.jpg
+  - assets/img/photos/oxford.jpg
+  - assets/img/photos/portrait.jpg
+  - assets/img/photos/scotland.jpg
+  - assets/img/photos/spain.jpg
+  - assets/img/photos/ug.jpg
+  - assets/img/photos/xinjiang.jpg
+  - assets/img/talks/ustgz.jpg
+  - assets/img/talks/volun.jpg
+  - assets/img/talks/counselor.jpg
+  - assets/img/talks/anni.jpg
+  - assets/img/talks/grad.jpg
+  - assets/img/talks/counselor2.jpg
+  - assets/img/talks/counselor3.jpg
+  - assets/img/talks/director.jpg
+  - assets/img/talks/hackathon.jpg
+  - assets/img/talks/fudan.jpg
+  - assets/img/talks/beltroad.jpg
+  - assets/img/talks/talk.jpg
