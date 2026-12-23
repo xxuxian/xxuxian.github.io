@@ -12,6 +12,19 @@
       icon: shopping-cart
       label: Buy
 
+- name: "AI-Driven Filmmaking: From Theory to Practice (《AI驅動電影製作：從理論到實踐》)"
+  venue: "Sino United Electronic Publishing, Hong Kong"
+  thumb: 'ai-driven-filmmaking.jpg'
+  date: "2026"
+  details: https://play.google.com/store/books/details?id=zbg1EgAAQBAJ
+  publish: Book, Sino United Electronic Publishing
+  authors: Tianyi Zhang, Yuqing Liu, <span class='black bold'>Xian Xu</span>, Anyi Rao (eds.)
+  image: 'ai-driven-filmmaking.jpg'
+  attach:
+    - url: "https://play.google.com/store/books/details?id=zbg1EgAAQBAJ"
+      icon: shopping-cart
+      label: Buy
+
 - name: "DVD: Scaffolding Non-Experts’ Ideation of Data Videos Through Co-Creation With AI"
   venue: "IEEE Transactions on Visualization and Computer Graphics (TVCG)"
   thumb: 'dvd.jpg'
