@@ -6,6 +6,21 @@ include_header: page_header.html
 nav_item: Talks and Outreach
 ---
 
+<div class="mt3 mb3 px2">
+  <h3 class="border-bottom border-light-gray">Selected Invited Talks</h3>
+  {% for t in site.data.invited_talks %}
+  <div class="clearfix xs-px1 md-px2 mb1">
+    <div class="col xs-col-3 sm-col-2 px1 right-align h5">{{ t.date }}</div>
+    <div class="col xs-col-9 sm-col-10 px1">
+      <span class="bold">{{ t.title }}</span><br/>{{ t.venue }}
+    </div>
+  </div>
+  {% endfor %}
+</div>
+
+<div class="px2"><h3 class="border-bottom border-light-gray">Outreach and Moments</h3></div>
+
+
 
 {% for photo in site.data.talks %}
 <div class="col sm-col-6 px2 mt2 mb2 {% if forloop.last %}mb4{% endif %}" style="min-height: 300px">
@@ -19,4 +34,3 @@ nav_item: Talks and Outreach
       </a>
   </div>
 {% endfor %}
-

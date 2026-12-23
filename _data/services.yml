@@ -1,56 +1,46 @@
-- cate: Organizing Committee
-- conferences:
-  - position: "Poster Chair"
-    conference: "IEEE PacificVis"
-    date: "2023"
+- cate: Associate Chair
+  conferences:
+    - position: "Associate Chair, User Experience and Usability subcommittee"
+      conference: "ACM CHI Conference on Human Factors in Computing Systems"
+      date: "2025–2026"
+    - position: "Associate Chair, AI and Design subcommittee"
+      conference: "ACM Designing Interactive Systems (DIS)"
+      date: "2026"
+    - position: "Associate Chair, TVCG Journal Track"
+      conference: "IEEE Pacific Visualization Symposium (PacificVis)"
+      date: "2026"
 
-  - position: "Abstract Chair"
-    conference: "Conference on Intelligent Systems for Molecular Biology (ISMB), BioVis COSI"
-    date: "2022-2023"
+- cate: Organizing
+  conferences:
+    - position: "Organiser, Courses and Birds of a Feather"
+      conference: "SIGGRAPH Asia"
+      date: "2025–2026"
+    - position: "Organiser and Speaker"
+      conference: "Workshop on Computer Vision for Creative Editing and Understanding, SIGGRAPH Asia"
+      date: "2025"
+    - position: "Advisory Committee Member"
+      conference: "HKUST AI Film Festival"
+      date: "2026"
+    - position: "Leading Organiser"
+      conference: "Inaugural HKUST AI Film Festival"
+      date: "2025"
+    - position: "Workshop Organiser"
+      conference: "ChinaVis Workshop on Data Storytelling and Creative Practices in Art Visualization"
+      date: "2024"
 
-  - position: "Workshop Organizer"
-    conference: "Visualization in Biomedical AI workshop @ IEEE VIS"
-    date: "2022"
+- cate: Editorial and Judging
+  conferences:
+    - position: "Guest Editor"
+      conference: "Design and Artificial Intelligence"
+      date: ""
+    - position: "Contest Judge"
+      conference: "IEEE PacificVis Visual Data Storytelling Contest"
+      date: "2025"
+    - position: "Committee Member"
+      conference: "China Society of Image and Graphics (CSIG)"
+      date: ""
 
-  - position: "Tutorial Organizer"
-    conference: "Building Interactive Visualizations of Genomics Data with Gosling @ ISMB 2022"
-    date: "2022"
-    
-- cate: Program Committee
-- conferences:
-  - conference: "IEEE VIS Conference"
-    date: "2023"
-  
-  - conference: "ACM Conference on Intelligent User Interfaces"
-    date: "2023"
-
-  - conference: "IEEE Pacific Vis 2022 Visualization Meets AI Workshop"
-    date: "2022"
-
-  - conference: "ChinaVis Conference"
-    date: "2022"
-
-- cate: Conference Paper Review
-- conferences:
-  - conference: "IEEE VIS Conference"
-    date: "2018-2022"
-
-  - conference: "ACM CHI Conference on Human Factors in Computing Systems"
-    date: "2019-2023"
-
-  - conference: "ChinaVis Conference"
-    date: "2019-2021"
-
-  - conference: "EuroVis Conference"
-    date: "2019-2023"
-
-- cate: Invited Journal Review
-- conferences:
-  - conference: IEEE Transactions on Visualization and Computer Graphics
-    date: 2019-2023
-  - conference: Journal of Visualization 
-    date: 2021-2022
-  - conference: IEEE Computer Graphics and Applications 
-    date: 2021-2022
-  - conference: Oxford Bioinformatics
-    date: 2022
+- cate: Reviewing
+  conferences:
+    - conference: "ACM CHI and DIS; IEEE TVCG and IEEE VIS; EuroVis; IEEE PacificVis"
+      date: ""

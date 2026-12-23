@@ -1,34 +1,14 @@
 ---
 layout: default
 title: "Awards"
-header_title: Awards
+header_title: Awards and Service
 include_header: page_header.html
 nav_item: Awards
 
 ---
 
 
-<!-- <div>
-    <h3 class="border-bottom border-light-gray">Professional Service</h3>
-    
-    {% for service in site.data.services %}
-        <div class="xs-px1 md-px4 bold">{{service.cate}}</div>
-        {% for conference in service.conferences %}
-        <div class="clearfix xs-px1 md-px4">
-            <div class="col xs-col-2 px1 right-align">
-                {{conference.date}}
-            </div>
-            <div class="col xs-col-10  px1">
-                {% if conference.position %}
-                <span class="bold">{{conference.position}} </span> <br/> {{conference.conference}}
-                {% else %}
-                {{conference.conference}}
-                {% endif %}
-            </div>
-        </div>
-        {% endfor %}
-    {% endfor %}
-</div> -->
+
 
 
 <div class="mt3">
@@ -44,5 +24,27 @@ nav_item: Awards
             {{award.institute}}
         </div>
     </div>
+    {% endfor %}
+</div>
+
+<div class="mt4 mb4">
+    <h3 class="border-bottom border-light-gray">Professional Service</h3>
+    
+    {% for service in site.data.services %}
+        <div class="xs-px1 md-px4 bold mt3 mb1">{{service.cate}}</div>
+        {% for conference in service.conferences %}
+        <div class="clearfix xs-px1 md-px4">
+            <div class="col xs-col-2 px1 right-align">
+                {{ conference.date | default: "&nbsp;" }}
+            </div>
+            <div class="col xs-col-10  px1">
+                {% if conference.position %}
+                <span class="bold">{{conference.position}} </span> <br/> {{conference.conference}}
+                {% else %}
+                {{conference.conference}}
+                {% endif %}
+            </div>
+        </div>
+        {% endfor %}
     {% endfor %}
 </div>

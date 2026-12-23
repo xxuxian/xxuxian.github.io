@@ -6,10 +6,11 @@ url: "https://xxuxian.github.io/"
 nav:
   main:
     # home: "/"
-    Publication: "/research"
+    Publications: "/research"
     Creations: "/creations"
     Talks and Outreach: '/talks'
     Awards: '/awards'
+    CV: '/CV'
     Life: "/photos"
   # CV: "/CV"
     

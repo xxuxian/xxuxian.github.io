@@ -1,125 +1,91 @@
-- label: other
-  title: Congratulations on the acceptance of our two papers at SIGGRAPH ASIA'25!
-  date: Sep, 2025
+- label: paper
+  title: One paper accepted to ACM CHI 2027.
+  date: Dec, 2026
+
+- label: award
+  title: StorySketcher received a Silver Medal at the Asia Exhibition of Innovations and Inventions Hong Kong, and was featured on RTHK.
+  date: Nov, 2026
+
+- label: paper
+  title: One paper published in the International Journal of Human–Computer Interaction (IJHCI).
+  date: Oct, 2026
 
 - label: other
-  title: Congratulations on the acceptance of our two papers at ACM UIST'25!
+  title: "My book <i>Human-Machine Symbiosis: A Practical Guide to Filmmaking in the AI Era</i> was published by Peking University Press."
+  date: Aug, 2026
+
+- label: award
+  title: StorySketcher received a Gold Medal at the Silicon Valley International Invention Festival.
+  date: Aug, 2026
+
+- label: paper
+  title: One paper published in IEEE TVCG.
+  date: Jul, 2026
+
+- label: award
+  title: StorySketcher received a Gold Medal at the International Exhibition of Inventions Geneva.
+  date: Mar, 2026
+
+- label: paper
+  title: Two IEEE TVCG papers presented at IEEE VR 2026.
+  date: Mar, 2026
+
+- label: other
+  title: Serving as an Associate Chair for ACM DIS 2026 and IEEE PacificVis 2026.
+  date: 2026
+
+- label: other
+  title: Joined Lingnan University as a tenure-track Assistant Professor.
+  date: Sep, 2025
+
+- label: paper
+  title: Two papers accepted to SIGGRAPH Asia 2025.
+  date: Sep, 2025
+
+- label: paper
+  title: Two papers accepted to ACM UIST 2025.
   date: Aug, 2025
 
 - label: other
-  title: Serving as an Assoiate Chair at ACM CHI 2026
-  date: Aug, 2024
+  title: Serving as an Associate Chair for ACM CHI 2026.
+  date: Aug, 2025
 
-- label: other
-  title: Congratulations on the acceptance of our paper at SIGGRAPH'25!
-  date: June, 2025
+- label: paper
+  title: One paper accepted to ACM SIGGRAPH 2025.
+  date: Jun, 2025
 
 - label: award
-  title: Our paper “Illuminating the Scene":" How Virtual Environments and Learning Modes Shape Film Lighting Mastery in Virtual Reality” has received an <a class='news-link' href='https://dl.acm.org/doi/10.1145/3641234.3671022' target='_blank'>Best Paper Honorable Mention Award</a> and be presented at IEEE VR 2025, 📍 Saint-Malo, France.
+  title: Our IEEE VR 2025 paper received a Best Paper Honorable Mention Award.
   date: Mar, 2025
 
-- label: other
-  title: Congratulations on the acceptance of our paper (Illuminating the Scene) at IEEE VR'25 TVCG track!
+- label: paper
+  title: Two papers accepted to ACM CHI 2025.
   date: Jan, 2025
 
 - label: other
-  title: Congratulations on the acceptance of our two papers at ACM CHI'25!
-  date: Jan, 2025
-
-- label: other
-  title: Serving as an Assoiate Chair at ACM CHI 2025 and ACM CSCW 2025
+  title: Serving as an Associate Chair for ACM CHI 2025.
   date: Sep, 2024
 
-- label: other
-  title: Congratulations on the acceptance of our paper (Telling Data Stories with the Hero's Journey) at IEEE VIS'24, and paper (Hearing the Moment with MetaEcho) at ACM MM'24!
+- label: paper
+  title: Papers accepted to IEEE VIS 2024 and ACM Multimedia 2024.
   date: Aug, 2024
 
-- label: travel
-  title: Our poster <a class='news-link' href='https://dl.acm.org/doi/10.1145/3641234.3671022' target='_blank'>MetaCrew</a> be presented at ACM SIGGRAPH 2024, 📍 Denver, USA
-  date: July, 2024
+- label: talk
+  title: Invited talk and art workshop at ChinaVis 2024.
+  date: Jul, 2024
 
 - label: talk
-  title: Gave an invited panel discussion on Bridging Art and Design with Technology at Hong Kong Metropolitan University, 📍 Hong Kong, China
-  date: July, 2024
+  title: Invited panel at Hong Kong Metropolitan University.
+  date: Jul, 2024
 
 - label: talk
-  title: Gave an invited talk and organized an art workshop at ChinaVis 2024, 📍 Hong Kong, China
-  date: July, 2024
-
-- label: talk
-  title: Gave an invited talk at Singapore Management University, 📍 Singapore
-  date: May, 2024
-
-- label: travel
-  title: Attended ACM WWW 2024 and presented a paper <a class='news-link' href='https://dl.acm.org/doi/10.1145/3589335.3652003' target='_blank'>DigitalDemocracy</a>, 📍 Singapore
+  title: Invited talk at Singapore Management University.
   date: May, 2024
 
 - label: talk
-  title: Gave an invited talk at The Central Academy of Drama and Tsinghua University, 📍 Beijing, China
+  title: Invited talks at The Central Academy of Drama and Tsinghua University.
   date: Dec, 2023
 
-- label: travel
-  title: Our paper <a class='news-link' href='https://dl.acm.org/doi/abs/10.1145/3581783.3612580' target='_blank'>FeelingPresent</a>be oral presented at ACM MM 2023 Conference, 📍 Ottawa, Canada
-  date: Nov, 2023
-
-- label: travel
-  title: Attended IEEE VIS 2023 Conference and presented a poster <https://virtual.ieeevis.org/year/2023/poster_v-vis-posters-1068.html' target='_blank'>VisualizingClimax</a>, 📍 Melbourne, Australia
-  date: Oct, 2023
-
 - label: talk
-  title: Gave an invited talk in Phoenix Satellite Television (鳳凰衛視), topic on How to Use Data Visualization in News Video Production, 📍 Hong Kong, China
+  title: Invited talk at Phoenix Satellite Television.
   date: Oct, 2023
-
-# - label: talk
-#   title: Gave an invited talk in HKUST(GZ) CMA Seminar, 📍 Guanghzhou, China
-#   date: Oct, 2023
-
-# - label: other
-#   title: Obtained a Ph.D. degree and became the first doctoral graduate in Computational Media and Arts at HKUST 🎓
-#   date: Aug, 2023
-
-# - label: other
-#   title: Passed my PhD dissertation defense 🎆
-#   date: Aug, 2023
-
-# - label: travel
-#   title: Visited the University of Cambridge, became a member of <a class='news-link' href='https://www.cdh.cam.ac.uk/' target='_blank'>CDH</a>.
-#   date: Mar-Jul, 2023
-
-# - label: paper
-#   title: Presented a paper <a class='news-link' href='https://dl.acm.org/doi/fullHtml/10.1145/3544548.3580701' target='_blank'>CinematicEnding</a> at ACM CHI 2023 Conference, 📍 Hamburg, Germany
-#   date: Apr, 2023
-
-# - label: talk
-#   title: Gave an invited talk in Fudan University (FDU-VIS), 📍 Shanghai, China
-#   date: Mar, 2023
-
-# - label: paper
-#   title: Presented a poster <a class='news-link' href='https://ieeexplore.ieee.org/document/10108863' target='_blank'>MetaverseCinematography</a> at IEEE VR 2023 Conference, 📍 Shanghai, China
-#   date: Mar, 2023
-
-# - label: travel
-#   title: Visited the University of Oxford, working with Prof. Min Chen
-#   date: Jan-Mar, 2023
-
-# - label: award
-#   title: I am hornored to receive HKUST Overseas Research Award 🏆
-#   date: Jan, 2023
-
-# - label: travel
-#   title: Attended IEEE VIS 2022 Conference, 📍 Oklahoma City, USA
-#   date: Oct, 2022
-
-# - label: travel
-#   title: Attended Visualization Summer School at Peking University
-#   date: Jul, 2022
-
-# - label: other
-#   title: Passed the PhD qualification exam 🎉
-#   date: Jun, 2022
-
-# - label: paper
-#   title: Presented a paper <a class='news-link' href='https://dl.acm.org/doi/abs/10.1145/3491102.3501896' target='_blank'>CinematicOpening</a> at ACM CHI 2022 Conference
-#   date: May, 2022
-
- 

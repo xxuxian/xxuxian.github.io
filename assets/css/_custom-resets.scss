@@ -247,3 +247,17 @@ a.paper-attach{
   background-color: white;
   color: #333;
 }
+
+/* Home page typography: Merriweather for reading text, Open Sans for navigation and section headings */
+.home-interests {
+  color: #6f6f6f;
+  font-size: 1.05rem;
+  line-height: 1.55;
+}
+.home-news__item {
+  @include body-font;
+  font-size: 0.82rem;
+  line-height: 1.6;
+  margin-bottom: 0.55rem;
+}
+.home-news__item b { font-weight: 700; }

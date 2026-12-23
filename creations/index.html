@@ -5,6 +5,27 @@ header_title: Creations
 include_header: page_header.html
 nav_item: Creations
 ---
+
+<h3 class="px3">Recent Creative Works (2025–2026)</h3>
+
+<div class="px3 mb4">
+  {% for w in site.data.creations.recent %}
+  <div class="clearfix mxn2 py2 border-bottom border-light-gray">
+    {% if w.image %}
+    <div class="col sm-col-4 px2">
+      <img src="/assets/img/{{ w.image }}" alt="{{ w.title }}" style="width:100%;">
+    </div>
+    <div class="col sm-col-8 px2">
+    {% else %}
+    <div class="col sm-col-8 sm-col-right px2">
+    {% endif %}
+      <p class="h4 bold mt0 mb1">{{ w.title }} ({{ w.year }})</p>
+      <p class="h5 mb0">{{ w.description }}</p>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+
 <h3 class="px3">Virtual Soundstage - Art Mirror (2022)</h3>
 
 <div class="flex flex-wrap flex-start">

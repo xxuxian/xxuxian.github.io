@@ -3,13 +3,17 @@
 <div
   class="mxn2 clearfix mt1 py1{% unless include.exclude_divider %} border-bottom border-light-gray {% endunless %}  filterDiv show {{include.project.cate | join: ' ' }}"
   id="{{include.project.image | split: '.' | slice: 0 }}">
+  {% if include.project.image %}
   <div class="col sm-col-4 px2">
-    <a href="{{ include.project.details }}" target="_blank">
-      {% capture image_path %}projects/{{ include.project.image }}{% endcapture %}
+    {% capture image_path %}projects/{{ include.project.image }}{% endcapture %}
+    {% if include.project.details %}<a href="{{ include.project.details }}" target="_blank">{% endif %}
       {% include image.html path=image_path alt=include.project.name %}
-    </a>
+    {% if include.project.details %}</a>{% endif %}
   </div>
   <div class="col sm-col-8 px2">
+  {% else %}
+  <div class="col sm-col-8 sm-col-right px2">
+  {% endif %}
     {% if include.project.details %}
     <a href="{{ include.project.details }}" target="_blank"
       name="{{ include.project.name | downcase | replace:' ','-' | remove:',' }}">
