@@ -1,0 +1,51 @@
+---
+layout: wide
+---
+{% assign w = site.data.works | where: "slug", page.work | first %}
+{% assign shown = "" | split: "" %}
+{% for x in site.data.works %}{% unless x.hide %}{% assign shown = shown | push: x %}{% endunless %}{% endfor %}
+<article class="work-page">
+  <a class="work-back" href="/creations/">All works</a>
+  <header class="work-head">
+    <div>
+      <h1>{{ w.title }}</h1>
+      {% if w.title_zh %}<p class="work-zh" lang="zh">{{ w.title_zh }}</p>{% endif %}
+      <span class="work-meta">{{ w.year }}<br>{{ w.medium }}</span>
+    </div>
+    <div class="work-text">
+      {% for t in w.text %}<p>{{ t }}</p>{% endfor %}
+    </div>
+  </header>
+
+  <div class="work-media">
+    {% for i in w.images %}
+    <figure class="{% if i.wide %}wide{% endif %}{% if i.narrow %} narrow{% endif %}{% if i.tall %} tall{% endif %}{% if w.tint %} is-tint{% endif %}{% if w.mono %}{% unless i.colour %} is-mono{% endunless %}{% endif %}">
+      <img src="/assets/img/works/{{ i.file }}" alt="{% if i.caption %}{{ i.caption }}{% else %}{{ w.title }}{% endif %}"{% unless forloop.first %} loading="lazy"{% endunless %}>
+      {% if i.caption %}<figcaption>{{ i.caption }}</figcaption>{% endif %}
+    </figure>
+    {% endfor %}
+    {% for v in w.videos %}
+    <figure class="{% if v.wide %}wide{% endif %}">
+      <div class="work-video"><iframe src="https://www.youtube.com/embed/{{ v.id }}" title="{{ v.title }}" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+      <figcaption>{{ v.title }}</figcaption>
+    </figure>
+    {% endfor %}
+  </div>
+
+  <footer class="work-notes">
+    <div>
+      <p>{{ w.credits }}</p>
+    </div>
+    <div>
+      {% for s in w.shown %}<p>{{ s }}</p>{% endfor %}
+      {% if w.links %}<p class="work-links">{% for l in w.links %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }}</a>{% endfor %}</p>{% endif %}
+    </div>
+  </footer>
+
+  {% for x in shown %}{% if x.slug == w.slug %}{% assign n = forloop.index %}{% assign p = forloop.index0 | minus: 1 %}
+  <nav class="work-next">
+    <span>{% if p >= 0 %}<a href="/creations/{{ shown[p].slug }}/">Previous: {{ shown[p].title }}</a>{% endif %}</span>
+    <span>{% if shown[n] %}<a href="/creations/{{ shown[n].slug }}/">Next: {{ shown[n].title }}</a>{% endif %}</span>
+  </nav>
+  {% endif %}{% endfor %}
+</article>

@@ -107,3 +107,8 @@ exclude:
   - assets/img/talks/fudan.jpg
   - assets/img/talks/beltroad.jpg
   - assets/img/talks/talk.jpg
+  - assets/img/photos/book
+  - assets/img/photos/glamorous_time
+  - assets/img/photos/kashgar.jpg
+  - assets/img/works/ab-sides.jpg
+  - assets/img/works/hurt.jpg

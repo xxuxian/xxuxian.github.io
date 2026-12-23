@@ -1,0 +1,314 @@
+# Works shown on the Creations page, in this order. The first one is the large cover.
+# Each work needs a page file: creations/<slug>/index.html (copy an existing one).
+# To hide a work: add "hide: true" here, and "published: false" in its page file.
+
+- slug: body-as-brush
+  title: Body as Brush, Gesture as Landscape
+  year: "2026"
+  type: Installation
+  medium: Interactive Peking opera installation, real-time ink painting on a curved screen
+  cover: body-as-brush.jpg
+  ratio: 1.9
+  text:
+    - The performer becomes the painter. Each gesture of Peking opera calls up its own part of a Chinese landscape, so that mountains, water, clouds, cranes and trees grow across the screen as the body moves.
+    - Audiences are invited to choose a role, learn a movement and leave their own scroll behind.
+  credits: "Xian Xu, Ji Tiange, Wang Zhaolong and Shi Yi"
+  shown:
+    - Aranya Theatre Festival, Migratory Birds 300, 2026 (installation and workshop)
+    - First-Class Work, ChinaVis 2026, Data Visualisation and Humanities Creativity category (as supervisor)
+  images:
+    - file: body-as-brush.jpg
+      caption: "Four role types of Peking opera painting one landscape: Jing, Sheng, Dan and Chou."
+      wide: true
+    - file: body-as-brush-4.jpg
+      caption: Exhibition poster, Aranya Theatre Festival.
+      tall: true
+    - file: body-as-brush-2.jpg
+      caption: Ink follows the gesture of the performer.
+    - file: body-as-brush-3.jpg
+      caption: A landscape generated during the interaction.
+
+- slug: weave-of-twin-towers
+  title: Weave of Twin Towers
+  title_zh: 脉织双城
+  year: "2026"
+  type: Moving Image
+  medium: AI light art, two synchronised channels, 2-minute loop
+  cover: weave.jpg
+  ratio: 1.8
+  text:
+    - Two towers become one screen. On the East Tower, fragments of city memory drift through lit windows. On the West Tower, they are woven into a single fabric of light.
+    - Shikumen brickwork, handwoven cloth, straw weaving, embroidery, paper-cutting and ink appear as slow-moving texture rather than as images of the past.
+  credits: "Magic Brush Team: Xian Xu, Ting Xu and Zixuan Lin"
+  shown:
+    - Created for the twin towers of the Zhangjiang Science Gate, Shanghai, as an entry to the Zhangjiang Urban Beacon AI Art Exhibition 2026
+  images:
+    - file: weave-west.jpg
+      caption: "West Tower: Urban Tapestry."
+    - file: weave-east.jpg
+      caption: "East Tower: Urban Projector."
+  videos:
+    - id: x4c3k2G657U
+      title: Channel 1
+    - id: ppsBksll8bU
+      title: Channel 2
+  links:
+    - label: Project website
+      url: https://innnnn82.github.io/PULSE-WEAVE-TWIN-CITIES/
+
+- slug: knock-at-the-door
+  title: Knock at the Door
+  title_zh: 叩门
+  year: "2026"
+  type: Moving Image
+  medium: AI-assisted narrative short film, 5 minutes
+  cover: knock.jpg
+  ratio: 1.78
+  text:
+    - In an old Hong Kong tong lau, three neighbours who do not know how to ask for help are drawn together by a series of small, everyday knocks.
+    - The film has about twenty lines of dialogue. Doors that are closed, ajar and open, and a slow turn from cold rain to warm light, carry the rest.
+  credits: "Ting Xu, screenwriter and director; Zixuan Lin, AI visual generation and post-production; Shiqin Hou, prompt engineering and research; Xian Xu, project supervisor"
+  shown:
+    - Case study in Human-Machine Symbiosis, Peking University Press, 2026
+  images:
+    - file: knock.jpg
+      caption: The stairwell.
+      wide: true
+  links:
+    - label: Watch the film
+      url: https://www.bilibili.com/video/BV12teM6RELF/
+    - label: Project website
+      url: https://innnnn82.github.io/Knock-at-the-door/
+
+- slug: storysketcher
+  title: StorySketcher
+  title_zh: 神筆馬良
+  year: "2026"
+  type: Interactive
+  medium: Drawing and storytelling with a multi-agent AI system
+  cover: storysketcher-2.jpg
+  ratio: 1.81
+  text:
+    - Children draw, talk and decide what happens next. The AI answers as a story partner and never takes the pen away.
+  credits: "Invented by Xian Xu"
+  shown:
+    - Gold Medal, 51st International Exhibition of Inventions Geneva, 2026
+    - Gold Medal, Silicon Valley International Invention Festival, 2026
+    - Silver Medal, 6th Asia Exhibition of Innovations and Inventions Hong Kong, 2026
+  images:
+    - file: storysketcher-2.jpg
+      caption: The drawing canvas and the story it starts.
+      wide: true
+
+- slug: virtual-soundstages
+  title: Virtual Soundstages
+  year: 2022–2024
+  type: Interactive
+  medium: Virtual reality environments
+  cover: soundstage.jpg
+  ratio: 2.19
+  text:
+    - The film set, rebuilt in light and space. In these virtual stages, light, colour, camera and sound become materials that can be touched, moved and learned.
+    - The series began with Art Mirror, a soundstage for cinematography lighting, and grew to include works on physical and virtual lighting practice and on recording sound for film.
+  credits: "Art Mirror designed by Xian Xu; later works with Zheng Wei and collaborators"
+  shown:
+    - Asian Digital Art Exhibition (Film MetaStudio)
+    - ACM Multimedia 2023 and 2024
+  images:
+    - file: soundstage-1.jpg
+      caption: Key visual for Feeling Present, 2023.
+      wide: true
+    - file: soundstage-2.jpg
+      caption: Art Mirror, the stage from above.
+    - file: soundstage-3.jpg
+      caption: Art Mirror, placing the light.
+    - file: soundstage-4.jpg
+      caption: Key visual for MetaEcho, 2024.
+      wide: true
+  videos:
+    - id: cnGEh5gRewM
+      title: Art Mirror, demonstration
+      wide: true
+
+- slug: whats-next
+  title: "What’s Next . ! ? …"
+  year: "2022"
+  type: Moving Image
+  medium: Four data films
+  cover: endings.jpg
+  ratio: 2
+  text:
+    - One dataset, four endings. Made while COVID-19 was taking many older lives in Hong Kong, the four films tell the same story about vaccination and differ only in how they close.
+    - A full stop, an exclamation mark, a question mark and an ellipsis each leave the audience somewhere else.
+  credits: "Xian Xu, with Aoyu Wu, Leni Yang, Zheng Wei, Rong Huang, David Yip and Huamin Qu"
+  shown:
+    - Published as Is It the End? Guidelines for Cinematic Endings in Data Videos, ACM CHI 2023
+  images:
+    - file: endings-2.jpg
+      caption: "What’s Next: The Art of Cinematic Endings in Data Video."
+      wide: true
+  videos:
+    - id: 4IMM4hm6u4s
+      title: "Full stop ."
+    - id: k3TYQH04C9c
+      title: "Exclamation !"
+    - id: DTELnCjSA2E
+      title: "Question ?"
+    - id: qZ-ZgWOUwdU
+      title: "Ellipsis …"
+  links:
+    - label: Online gallery
+      url: https://cinematicendings.github.io/#/Gallery
+
+- slug: daytime-in-kashgar
+  title: Daytime in Kashgar
+  year: "2020"
+  type: Photography
+  medium: Photographic series
+  cover: kashgar.jpg
+  ratio: 1.5
+  text:
+    - Made in October 2020 in Kashgar, on the western edge of China. The series looks for harmony in three places, in nature, in daily life, and in culture and belief.
+  credits: "Photographs by Xian Xu"
+  images:
+    - file: kashgar.jpg
+      wide: true
+    - file: kashgar-2.jpg
+      tall: true
+    - file: kashgar-5.jpg
+    - file: kashgar-3.jpg
+    - file: kashgar-4.jpg
+    - file: kashgar-6.jpg
+
+- slug: robotic-installations
+  title: Robotic Installations with Baoyang Chen
+  year: "2025"
+  type: Installation
+  medium: Robotic arms, quadruped robots, silk, glass and virtual reality
+  cover: robotic.jpg
+  ratio: 1.52
+  text:
+    - Three installations by the artist Baoyang Chen, developed into research papers together. Robots pull a sheet of silk into the air, share a dim room with visitors, and lead people in headsets through a maze of glass.
+    - Together they ask how machine behaviour can be read, trusted or doubted with the body.
+  credits: "Installations by Baoyang Chen; research and papers with Xian Xu and Huamin Qu. Photographs © Baoyang Chen"
+  shown:
+    - SIGGRAPH 2025 and SIGGRAPH Asia 2025 Art Papers
+    - ICRA 2025 Art Program
+  images:
+    - file: robotic.jpg
+      caption: Airy, 2025.
+      wide: true
+    - file: robotic-2.jpg
+      caption: Open Horizons, Colliding Bodies, 2025.
+    - file: robotic-3.jpg
+      caption: Symbiosis of Agents, 2025.
+
+- slug: mind-reader
+  title: Mind Reader
+  year: "2015"
+  type: Moving Image
+  medium: Short film
+  cover: mind-reader.jpg
+  ratio: 2.4
+  text:
+    - A man pretends to be blind and passes himself off as a mind reader. What people take for a gift is only the closeness with which he watches them.
+  credits: "Written and directed by Xian Xu"
+  videos:
+    - id: A87gV0pNyUI
+      title: Mind Reader
+      wide: true
+
+- slug: ab-sides
+  title: AB Sides
+  year: "2014"
+  type: Moving Image
+  medium: Short film
+  cover: ab-sides.jpg
+  ratio: 2.32
+  hide: true
+  text:
+    - A wrong phone number gives a girl two voices, one warm at night and one cold by day.
+  credits: "Written and directed by Xian Xu"
+  videos:
+    - id: O_p9gmEzvws
+      title: AB Sides
+      wide: true
+
+- slug: hurt
+  title: Hurt
+  year: "2014"
+  type: Moving Image
+  medium: Short film
+  cover: hurt.jpg
+  ratio: 2.38
+  hide: true
+  text:
+    - A young woman in her first relationship chooses between the man who loves her and the one she loves.
+  credits: "Written and directed by Xian Xu"
+  videos:
+    - id: xS2J7Gs4Too
+      title: Hurt
+      wide: true
+
+- slug: human-machine-symbiosis
+  title: Human-Machine Symbiosis
+  title_zh: 人机共生
+  year: "2026"
+  type: Writing
+  medium: Book, Peking University Press
+  cover: symbiosis.jpg
+  ratio: 1
+  tint: true
+  text:
+    - A practical guide to filmmaking in the AI era, on how people and machines can share the work of making a film. It includes Knock at the Door as a case study.
+  credits: "Xian Xu and Ting Xu"
+  images:
+    - file: symbiosis.jpg
+      narrow: true
+  links:
+    - label: Buy the book
+      url: https://item.jd.com/14773557.html
+
+- slug: our-glamorous-time
+  title: Our Glamorous Time
+  title_zh: 你和我的倾城时光
+  year: "2018"
+  type: Writing
+  medium: Television series, screenplay
+  cover: glamorous.jpg
+  ratio: 1.33
+  mono: true
+  text:
+    - A television drama set in Wuhan, about two young people who rebuild a family company and find each other on the way. Broadcast nationally on Dragon TV and Zhejiang TV.
+  credits: "Co-screenwriter: Xian Xu. Adapted from the novel by Ding Mo"
+  images:
+    - file: glamorous.jpg
+      caption: On set with Zhao Liying.
+    - file: glamorous-3.jpg
+      caption: On set with Yu Haoming and Meng Rui.
+  links:
+    - label: About the series
+      url: https://en.wikipedia.org/wiki/Our_Glamorous_Time
+
+- slug: i-like-to-be-independent
+  title: I Like to Be Independent
+  title_zh: 我喜欢这样独立的自己
+  year: "2017"
+  type: Writing
+  medium: Book, Haitian Publishing House, Shenzhen
+  cover: independent.jpg
+  ratio: 1.34
+  mono: true
+  text:
+    - Two sisters enter the same drama academy ten years apart. The same path, and two different lives.
+    - The book travelled to book fairs, universities, schools and bookshops in Beijing, Guangzhou, Shenzhen, Nanjing and Foshan in 2017 and 2018.
+  credits: "Ting Xu and Xian Xu"
+  images:
+    - file: independent-2.jpg
+      caption: Cover.
+      tall: true
+      colour: true
+    - file: independent.jpg
+      caption: Book signing, Beijing City University, January 2018.
+    - file: independent-3.jpg
+      caption: Book talk, Beijing City University, January 2018.

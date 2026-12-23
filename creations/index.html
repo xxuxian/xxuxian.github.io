@@ -1,241 +1,54 @@
 ---
-layout: default
+layout: wide
 title: "Creations"
-header_title: Creations
-include_header: page_header.html
 nav_item: Creations
 ---
-
-<h3 class="px3">Recent Creative Works (2025–2026)</h3>
-
-<div class="px3 mb4">
-  {% for w in site.data.creations.recent %}
-  <div class="clearfix mxn2 py2 border-bottom border-light-gray">
-    {% if w.image %}
-    <div class="col sm-col-4 px2">
-      <img src="/assets/img/{{ w.image }}" alt="{{ w.title }}" style="width:100%;">
-    </div>
-    <div class="col sm-col-8 px2">
-    {% else %}
-    <div class="col sm-col-8 sm-col-right px2">
-    {% endif %}
-      <p class="h4 bold mt0 mb1">{{ w.title }} ({{ w.year }})</p>
-      <p class="h5 mb0">{{ w.description }}</p>
-    </div>
+{% assign hero = site.data.works | first %}
+<a class="works-hero" href="/creations/{{ hero.slug }}/">
+  <img src="/assets/img/works/{{ hero.cover }}" alt="{{ hero.title }}">
+  <div class="works-hero-label">
+    <h1>{{ hero.title }}</h1>
+    <p>{{ hero.year }}. {{ hero.medium }}</p>
   </div>
-  {% endfor %}
-</div>
+</a>
 
-<h3 class="px3">Virtual Soundstage - Art Mirror (2022)</h3>
-
-<div class="flex flex-wrap flex-start">
-  {% for talk in site.data.creations.soundstage.talks %}
-    <div class="border-bottom border-light-gray px3 md-col-12 sm-col-12">
-      
-      <div class="iframe-wrapper">
-        {% if talk.embed_url %}
-        <iframe data-src="{{ talk.embed_url }}" frameborder="0" allowfullscreen class="lazyload"></iframe>
-        {% else %}
-        <video controls poster="{{talk.video_poster}}"> <source src='{{talk.local_video}}' type="video/mp4"/> </video>
-        {% endif %}
-      </div>
-        <p class="h5 bold mb0">{{ talk.name }}</p> 
-        <span class="h5">{{ talk.description }}</span>
-      <p class="h6 mb0 tight-line-height">
-        {% for link in talk.links %}
-          <a href="{{ link.url }}" target="_blank">{{ link.label }}</a>{% unless forloop.last %}|{% endunless %}
-        {% endfor %}      
-      </p>
-    </div>
-  {% endfor %}
+<div class="works">
+  <div class="works-filter" role="group" aria-label="Filter works">
+    <button type="button" data-type="" aria-pressed="true">All works</button>
+    <button type="button" data-type="Installation" aria-pressed="false">Installation</button>
+    <button type="button" data-type="Moving Image" aria-pressed="false">Moving Image</button>
+    <button type="button" data-type="Interactive" aria-pressed="false">Interactive</button>
+    <button type="button" data-type="Photography" aria-pressed="false">Photography</button>
+    <button type="button" data-type="Writing" aria-pressed="false">Writing</button>
   </div>
 
-
-
-<h3 class="px3">Four Cinematic Data Video Endings with Punctuation Marks (2022)</h3>
-
-<div class="flex flex-wrap flex-start">
-  {% for poster in site.data.creations.cinematic.posters %}
-    <div class="col sm-col-12 px2 mt2 mb0 {% if forloop.last %}mb0{% endif %}" style="min-height: 120px">
-        <a href="/assets/img/projects/{{poster.url}}" target="_blank" class="block button button-transparent button-narrow border border-light-gray px1 py1">
-          <img 
-          style= "image-orientation: from-image;"
-        data-src="/assets/img/projects/{{poster.url}}" alt="{{poster.title}}" class="valign-middle lazyload">
-          <div class="px1 pt1 center">
-            <span class="mt0 mb0 h6 header-font">{{poster.title}}</span>
-          </div>
-          </a>
-      </div>
-  {% endfor %}
-</div>
-
-<div>
-  <div class="flex flex-wrap flex-start">
-    {% for talk in site.data.creations.cinematic.talks %}
-      <div class="border-bottom border-light-gray px3 md-col-6 sm-col-12">
-        
-        <div class="iframe-wrapper">
-          {% if talk.embed_url %}
-          <iframe data-src="{{ talk.embed_url }}" frameborder="0" allowfullscreen class="lazyload"></iframe>
-          {% else %}
-          <video controls poster="{{talk.video_poster}}"> <source src='{{talk.local_video}}' type="video/mp4"/> </video>
-          {% endif %}
-        </div>
-          <p class="h5 bold mb0">{{ talk.name }}</p> 
-          <span class="h5">{{ talk.description }}</span>
-        <p class="h6 mb0 tight-line-height">
-          {% for link in talk.links %}
-            <a href="{{ link.url }}" target="_blank">{{ link.label }}</a>{% unless forloop.last %}|{% endunless %}
-          {% endfor %}      
-        </p>
-      </div>
-    {% endfor %}
+  <div class="works-wall">
+    {% for w in site.data.works %}{% unless w.hide %}
+    <a class="work-card" data-type="{{ w.type }}" href="/creations/{{ w.slug }}/"{% if forloop.first %} hidden data-hero{% endif %}
+       style="flex: {{ w.ratio }} 1 {{ w.ratio | times: 290 }}px">
+      <span class="work-frame{% if w.mono %} is-mono{% endif %}{% if w.tint %} is-tint{% endif %}" style="padding-top: calc(100% / {{ w.ratio }})">
+        <img src="/assets/img/works/{{ w.cover }}" alt="" loading="lazy">
+      </span>
+      <span class="work-title">{{ w.title }}</span>
+      <span class="work-meta">{{ w.year }}. {{ w.medium }}</span>
+    </a>
+    {% endunless %}{% endfor %}
   </div>
 </div>
 
-<h3 class="px3">My television scriptwriting work <a href="https://en.wikipedia.org/wiki/Our_Glamorous_Time" target="_blank">Our Glamorous Time</a></h3>
-
-<div class="flex flex-wrap flex-start">
-{% for photo in site.data.creations.scriptwriting.photos %}
-<div class="col sm-col-6 px2 mt2 mb2 {% if forloop.last %}mb4{% endif %}" style="min-height: 300px">
-    <a href="/assets/img/photos/glamorous_time/{{photo.url}}" target="_blank" class="block button button-transparent button-narrow border border-light-gray px1 py1">
-      <img 
-      style= "image-orientation: from-image;"
-    data-src="/assets/img/photos/glamorous_time/{{photo.url}}" alt="{{photo.title}}" class="valign-middle lazyload">
-      <div class="px1 pt1 center">
-        <span class="mt0 mb0 h6 header-font">{{photo.title}}</span>
-      </div>
-      </a>
-  </div>
-{% endfor %}
-</div>
-
-
-
-<h3 class="px3">My first book I Like To Be Independent (2017)</h3>
-
-<div class="flex flex-wrap flex-start">
-  {% for photo in site.data.creations.book.photos %}
-  <div class="col sm-col-6 px2 mt2 mb2 {% if forloop.last %}mb4{% endif %}" style="min-height: 300px">
-      <a href="/assets/img/photos/book/{{photo.url}}" target="_blank" class="block button button-transparent button-narrow border border-light-gray px1 py1">
-        <img 
-        style= "image-orientation: from-image;"
-      data-src="/assets/img/photos/book/{{photo.url}}" alt="{{photo.title}}" class="valign-middle lazyload">
-        <div class="px1 pt1 center">
-          <span class="mt0 mb0 h6 header-font">{{photo.title}}</span>
-        </div>
-        </a>
-    </div>
-  {% endfor %}
-  </div>
-
-<h3 class="px3">My short film work as a director and screenwriter</h3>
-
-<div class="flex flex-wrap flex-start">
-  {% for talk in site.data.creations.films.videos %}
-    <div class="border-bottom border-light-gray px3 md-col-12 sm-col-12">
-      
-      <div class="iframe-wrapper">
-        {% if talk.embed_url %}
-        <iframe data-src="{{ talk.embed_url }}" frameborder="0" allowfullscreen class="lazyload"></iframe>
-        {% else %}
-        <video controls poster="{{talk.video_poster}}"> <source src='{{talk.local_video}}' type="video/mp4"/> </video>
-        {% endif %}
-      </div>
-        <p class="h5 bold mb0">{{ talk.name }}</p> 
-        <span class="h5">{{ talk.description }}</span>
-      <!-- <p class="h6 mb0 tight-line-height">
-        {% for link in talk.links %}
-          <a href="{{ link.url }}" target="_blank">{{ link.label }}</a>{% unless forloop.last %}|{% endunless %}
-        {% endfor %}      
-      </p> -->
-    </div>
-  {% endfor %}
-  </div>
-
-  <div class="flex flex-wrap flex-start">
-    {% for talk in site.data.creations.films.texts %}
-      <div class="border-bottom border-light-gray px3 md-col-12 sm-col-12">
-          <p class="h5 bold mb0">{{ talk.name }}</p> 
-          <span class="h5">{{ talk.description }}</span>
-        <!-- <p class="h6 mb0 tight-line-height">
-          {% for link in talk.links %}
-            <a href="{{ link.url }}" target="_blank">{{ link.label }}</a>{% unless forloop.last %}|{% endunless %}
-          {% endfor %}      
-        </p> -->
-      </div>
-    {% endfor %}
-    </div>
-
-<h3 class="px3">Photo shoots Daytime in Kashgar (2020)</h3>
-
-<div class="flex flex-wrap flex-start">
-  {% for talk in site.data.creations.album.photos %}
-    <div class="border-bottom border-light-gray px3 md-col-12 sm-col-12">
-      <a href="/assets/img/photos/{{talk.url}}" target="_blank" class="block button button-transparent button-narrow border border-light-gray px1 py1">
-        <img 
-        style= "image-orientation: from-image;"
-      data-src="/assets/img/photos/{{talk.url}}" class="valign-middle lazyload">
-        <div class="px1 pt1 center">
-        </div>
-        </a>
-        <p class="h5 bold mb0">{{ talk.name }}</p> 
-        <span class="h5">{{ talk.description }}</span>
-      <p class="h6 mb0 tight-line-height">
-        {% for link in talk.links %}
-          <a href="{{ link.url }}" target="_blank">{{ link.label }}</a>{% unless forloop.last %}|{% endunless %}
-        {% endfor %}      
-      </p>
-    </div>
-  {% endfor %}
-  </div>
-
-
-<!-- 
-<div class="flex flex-wrap flex-start">
-{% for talk in site.data.talks.invited_talks.talks %}
-  <div class="border-bottom border-light-gray px3 mb2 md-col-6 sm-col-12">
-    <div class="iframe-wrapper">
-      <iframe data-src="{{ talk.embed_url }}" frameborder="0" allowfullscreen class="lazyload"></iframe>
-    </div>
-    <p>
-      <p class="h5 bold mb1">{{ talk.name }}</p> 
-      {% for location in talk.locations %}
-      <span class="block h5">{{ location }}</span>
-      {% endfor %}    
-    </p>
-    <p class="h6 mb0 tight-line-height">
-      {% for link in talk.links %}
-        <a href="{{ link.url }}" target="_blank">{{ link.label }}</a>{% unless forloop.last %}|{% endunless %}
-      {% endfor %}      
-    </p>
-  </div>
-{% endfor %}
-</div>
-
-<div class="mt2 px3 left-align full-width">
-  <h2 >Paper Previews</h2>
-  {{ site.data.talks.paper_previews.subtitle }}
-</div>
-
-<div class="flex flex-wrap flex-start">
-{% for talk in site.data.talks.paper_previews.talks %}
-  <div class="border-bottom border-light-gray px3 md-col-6 sm-col-12">
-    
-    <div class="iframe-wrapper">
-      {% if talk.embed_url %}
-      <iframe data-src="{{ talk.embed_url }}" frameborder="0" allowfullscreen class="lazyload"></iframe>
-      {% else %}
-      <video controls poster="{{talk.video_poster}}"> <source src='{{talk.local_video}}' type="video/mp4"/> </video>
-      {% endif %}
-    </div>
-      <p class="h5 bold mb0">{{ talk.name }}</p> 
-      <span class="h5">{{ talk.description }}</span>
-    <p class="h6 mb0 tight-line-height">
-      {% for link in talk.links %}
-        <a href="{{ link.url }}" target="_blank">{{ link.label }}</a>{% unless forloop.last %}|{% endunless %}
-      {% endfor %}      
-    </p>
-  </div>
-{% endfor %}
-</div> -->
+<script>
+(function () {
+  var buttons = document.querySelectorAll('.works-filter button');
+  var cards = document.querySelectorAll('.work-card');
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var t = b.getAttribute('data-type');
+      buttons.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      cards.forEach(function (c) {
+        // the cover work joins the wall only when a filter is on
+        c.hidden = t ? c.getAttribute('data-type') !== t : c.hasAttribute('data-hero');
+      });
+    });
+  });
+})();
+</script>
