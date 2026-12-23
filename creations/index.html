@@ -24,8 +24,9 @@ nav_item: Creations
 
   <div class="works-wall">
     {% for w in site.data.works %}{% unless w.hide %}
+    {% if w.slug == "human-machine-symbiosis" %}<span class="work-break"></span>{% endif %}
     <a class="work-card" data-type="{{ w.type }}" href="/creations/{{ w.slug }}/"{% if forloop.first %} hidden data-hero{% endif %}
-       style="flex: {{ w.ratio }} 1 {{ w.ratio | times: 290 }}px">
+       style="flex: {{ w.ratio }} 1 {{ w.ratio | times: 255 }}px">
       <span class="work-frame{% if w.mono %} is-mono{% endif %}{% if w.tint %} is-tint{% endif %}" style="padding-top: calc(100% / {{ w.ratio }})">
         <img src="/assets/img/works/{{ w.cover }}" alt="" loading="lazy">
       </span>

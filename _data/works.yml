@@ -257,7 +257,7 @@
   type: Writing
   medium: Book, Peking University Press
   cover: symbiosis.jpg
-  ratio: 1
+  ratio: 0.75
   tint: true
   text:
     - A practical guide to filmmaking in the AI era, on how people and machines can share the work of making a film. It includes Knock at the Door as a case study.
@@ -268,6 +268,26 @@
   links:
     - label: Buy the book
       url: https://item.jd.com/14773557.html
+
+- slug: ai-driven-filmmaking
+  title: AI-Driven Filmmaking
+  title_zh: AI驅動電影製作：從理論到實踐
+  year: "2026"
+  type: Writing
+  medium: Edited book, Sino United Electronic Publishing
+  cover: ai-driven-filmmaking.jpg
+  ratio: 0.75
+  tint: true
+  text:
+    - An edited book written by teachers and students of the Division of Arts and Machine Creativity at HKUST, drawn from two semesters of teaching and film practice.
+    - It follows AI through screenwriting, image, sound and editing, and takes on the questions it raises about rights, bias and work.
+  credits: "Edited by Tianyi Zhang, Yuqing Liu, Xian Xu and Anyi Rao"
+  images:
+    - file: ai-driven-filmmaking.jpg
+      narrow: true
+  links:
+    - label: Buy the book
+      url: https://play.google.com/store/books/details?id=zbg1EgAAQBAJ
 
 - slug: our-glamorous-time
   title: Our Glamorous Time

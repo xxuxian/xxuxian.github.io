@@ -31,7 +31,7 @@
   date: "2026"
   details: https://doi.org/10.1109/TVCG.2026.3717858
   publish: IEEE Transactions on Visualization and Computer Graphics (TVCG'26)
-  authors: Xiaozhu Hu, Yuchao Zhuo, Bingyuan Wang, Zeyu Wang, Mingming Fan, Tristan Braud, <span class='black bold'>Xian Xu</span>*  (*corresponding author)
+  authors: Xiaozhu Hu, Yuchao Zhuo, Bingyuan Wang, Zeyu Wang, Mingming Fan, Tristan Braud, <span class='black bold'>Xian Xu</span>*
   image: 'dvd26.jpg'
   attach:
     - url: "https://doi.org/10.1109/TVCG.2026.3717858"
@@ -94,7 +94,7 @@
   date: "2026"
   details: https://doi.org/10.1109/TVCG.2026.3679109
   publish: IEEE Transactions on Visualization and Computer Graphics (IEEE VR'26)
-  authors: Zheng Wei, Jingchen Gao, Zhe Yan, Yihan Liu, Linjie Qiu, <span class='black bold'>Xian Xu</span>, Yun Huang, Huamin Qu
+  authors: Zheng Wei, Jingchen Gao, Zhe Yan, Yihan Liu, Linjie Qiu, <span class='black bold'>Xian Xu</span>*, Yun Huang*, Huamin Qu
   image: 'safevr26.jpg'
   attach:
     - url: "https://doi.org/10.1109/TVCG.2026.3679109"
@@ -147,7 +147,7 @@
   date: "2025"
   details: 
   publish: IEEE Transactions on Visualization and Computer Graphics (IEEE VR'25)<br/> 🏆 <span class="orange">Best Paper Honorable Mention</span>
-  authors: Zheng Wei, Jia Sun, Junxiang Liao, Lik-Hang Lee, Chan In Sio, Pan Hui, Huamin Qu, Wai Tong*, <span class='black bold'>Xian Xu</span>*  (*co-corresponding authors)
+  authors: Zheng Wei, Jia Sun, Junxiang Liao, Lik-Hang Lee, Chan In Sio, Pan Hui, Huamin Qu, Wai Tong*, <span class='black bold'>Xian Xu</span>*
   featured: true
   image: 'vr25.png'
   attach: 
@@ -164,7 +164,7 @@
   date: "2025"
   details: 
   publish: ACM Symposium on User Interface Software and Technology (ACM UIST’25)
-  authors: Runhua Zhang, Yang Ouyang, Leixian Shen, Yuying Tang, Xiaojuan Ma, Huamin Qu, <span class='black bold'>Xian Xu</span>
+  authors: Runhua Zhang, Yang Ouyang, Leixian Shen, Yuying Tang, Xiaojuan Ma, Huamin Qu, <span class='black bold'>Xian Xu</span>*
   featured: true
   image: 'uist25.png'
   attach: 
@@ -195,7 +195,7 @@
   date: "2025"
   details: 
   publish: IEEE International Symposium on Mixed and Augmented Reality (IEEE ISMAR’25)
-  authors: Zheng Wei, Jia Sun, Junxiang Liao, Lik-Hang Lee, Pan Hui, Huamin Qu, Wai Tong, <span class='black bold'>Xian Xu</span>
+  authors: Zheng Wei, Jia Sun, Junxiang Liao, Lik-Hang Lee, Pan Hui, Huamin Qu, Wai Tong*, <span class='black bold'>Xian Xu</span>*
   image: 'ismar25.png'
   attach: 
     - url: "https://arxiv.org/abs/2509.12027"
@@ -235,7 +235,7 @@
   date: "2025"
   details: 
   publish: IEEE Transactions on Visualization and Computer Graphics (TVCG'25)
-  authors: Zheng Wei, Yuelu Li, Wenchuan Lu, Qiming Gu, Huamin Qu, <span class='black bold'>Xian Xu</span>
+  authors: Zheng Wei, Yuelu Li, Wenchuan Lu, Qiming Gu, Huamin Qu, <span class='black bold'>Xian Xu</span>*
   featured: true
   image: 'vis25.png'
   attach:
@@ -261,7 +261,7 @@
   date: "2025"
   details: 
   publish: SIGGRAPH Art Papers (SIGGRAPH'25)
-  authors: Baoyang Chen, <span class='black bold'>Xian Xu</span>, Huamin Qu
+  authors: Baoyang Chen, <span class='black bold'>Xian Xu</span>*, Huamin Qu
   image: 'sigraph25.png'
   attach: 
     - url: "https://dl.acm.org/doi/10.1145/3736789"
@@ -312,7 +312,7 @@
   date: "2025"
   details: 
   publish: IEEE International Conference on Robotics and Automation (ICRA'25 Art Program), 2025
-  authors: Baoyang Chen, <span class='black bold'>Xian Xu</span>, Huamin Qu
+  authors: Baoyang Chen, <span class='black bold'>Xian Xu</span>*, Huamin Qu
   image: 'icra25.jpg'
 
 # - name: "'I Can’t Even Recall What I Bought': How Design Influences Impulsive Buying in Douyin Live Sales"
