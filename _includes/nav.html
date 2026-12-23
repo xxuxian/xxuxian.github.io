@@ -1,6 +1,6 @@
 <a class="skip" href="#content">Skip to content</a>
 <nav class="top" aria-label="Main">
-  <a class="top-name" href="/"{% if page.nav_item == "home" %} aria-current="page"{% endif %}>{{ site.name }}</a>
+  <a class="top-name" href="/"{% if page.nav_item == "home" %} aria-current="page"{% endif %}><img src="/assets/img/icons/logo-x.svg" width="26" height="26" alt="">{{ site.name }}</a>
   <ul>
     {% for nav_item in site.nav.main %}
     <li><a href="{{ nav_item[1] }}/"{% if page.nav_item == nav_item[0] or layout.nav_item == nav_item[0] %} aria-current="page"{% endif %}>{{ nav_item[0] }}</a></li>
