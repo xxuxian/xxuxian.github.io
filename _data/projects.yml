@@ -88,6 +88,7 @@
       label: DOI
 
 - name: "MetaCineMoji: Visualizing Film Set Communication in an Interactive Interface for Collaboration in Virtual LED Production"
+  hide: true
   date: "2026"
   details: https://doi.org/10.1016/j.visinf.2025.100284
   publish: Visual Informatics, 10(1), 2026
@@ -174,6 +175,7 @@
       icon: file
       label: PDF
   
+
 - name: "Airy Lift, Competitive Pulse, Veiled Machine Will"
   date: "2025"
   details: 
@@ -198,6 +200,7 @@
   #     label: PDF
 
 - name: "Transforming Cinematography Lighting Education in the Metaverse"
+  hide: true
   date: "2025"
   details: https://doi.org/10.1016/j.visinf.2024.11.003
   publish: Visual Informatics, 9(1), 2025
@@ -229,7 +232,6 @@
     - url: "https://arxiv.org/abs/2508.08020"
       icon: file
       label: PDF
-
 
 - name: "TangibleNet: Synchronous Network Data Storytelling through Tangible Interactions in Augmented Reality"
   date: "2025"
@@ -270,7 +272,19 @@
 #       icon: file
 #       label: PDF
   
+
+- name: "Digital Democracy at Crossroads: A Meta-Analysis of Web and AI Influence on Global Elections"
+  date: "2024"
+  publish: ACM WWW (The Web Conference) 2024
+  image: "led.jpg"
+  authors: Zheng Wei, <span class='black bold'>Xian Xu</span>, Pan Hui
+  attach:
+    - url: "https://dl.acm.org/doi/10.1145/3589335.3652003"
+      icon: file
+      label: PDF
+
 - name: "Telling Data Stories with the Hero’s Journey: Design Guidance for Creating Data Videos"
+  hide: true
   date: "2024"
   details: "https://doi.org/10.1109/TVCG.2024.3456330"
   publish: IEEE Transactions on Visualization and Computer Graphics (IEEE VIS'24)
@@ -291,7 +305,6 @@
 #     - url: "https://www.researchgate.net/publication/382887166_Hearing_the_Moment_with_MetaEcho_From_Physical_to_Virtual_in_Synchronized_Sound_Recording"
 #       icon: file
 #       label: PDF
-
 
 - name: "Is It the End? Guidelines for Cinematic Endings in Data Videos"
   date: "2023"
@@ -318,7 +331,6 @@
       icon: file
       label: PDF
 
-
 - name: "A Design Space for Applying the Freytag's Pyramid Structure to Data Stories"
   date: "2021"
   details: https://ieeexplore.ieee.org/document/9552203
@@ -333,8 +345,8 @@
       icon: home
       label: webpage 
 
-
 - name: "Understanding 3D data Videos: From Screens to Virtual Reality"
+  hide: true
   date: "2023"
   publish: IEEE PacificVis 2023
   image: "VR_Data_Videos.png"
@@ -357,18 +369,3 @@
 #     - url: "https://dl.acm.org/doi/pdf/10.1145/3581783.3612580"
 #       icon: file
 #       label: PDF
-
-
-- name: "Digital Democracy at Crossroads: A Meta-Analysis of Web and AI Influence on Global Elections"
-  date: "2024"
-  publish: ACM WWW (The Web Conference) 2024
-  image: "led.jpg"
-  authors: Zheng Wei, <span class='black bold'>Xian Xu</span>, Pan Hui
-  attach:
-    - url: "https://dl.acm.org/doi/10.1145/3589335.3652003"
-      icon: file
-      label: PDF
-
-
-
-
